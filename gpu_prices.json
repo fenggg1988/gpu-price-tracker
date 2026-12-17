@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T07:58:46Z",
+  "last_updated": "2026-12-17T14:45:35Z",
   "history": {
     "2026-06-23": [
       {
@@ -59843,24 +59843,24 @@
       {
         "provider": "Vast.ai (min)",
         "gpu_model": "H100 SXM 80GB",
-        "price_per_hour_usd": 1.736,
+        "price_per_hour_usd": 1.789,
         "category": "current",
         "source": "live",
         "extra": {
-          "sample_size": 8
+          "sample_size": 5
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
         "gpu_model": "H100 SXM 80GB",
-        "price_per_hour_usd": 3.141,
+        "price_per_hour_usd": 3.341,
         "category": "current",
         "source": "live",
         "extra": {
-          "sample_size": 8
+          "sample_size": 5
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Secure)",
@@ -59868,7 +59868,7 @@
         "price_per_hour_usd": 4.39,
         "category": "current",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Community)",
@@ -59876,29 +59876,29 @@
         "price_per_hour_usd": 2.69,
         "category": "current",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (min)",
         "gpu_model": "A100 SXM 80GB",
-        "price_per_hour_usd": 0.989,
+        "price_per_hour_usd": 0.937,
         "category": "previous",
         "source": "live",
         "extra": {
-          "sample_size": 13
+          "sample_size": 7
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
         "gpu_model": "A100 SXM 80GB",
-        "price_per_hour_usd": 1.083,
+        "price_per_hour_usd": 1.136,
         "category": "previous",
         "source": "live",
         "extra": {
-          "sample_size": 13
+          "sample_size": 7
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Secure)",
@@ -59906,7 +59906,7 @@
         "price_per_hour_usd": 2.19,
         "category": "previous",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Community)",
@@ -59914,18 +59914,18 @@
         "price_per_hour_usd": 1.39,
         "category": "previous",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (min)",
         "gpu_model": "H200 SXM 141GB",
-        "price_per_hour_usd": 4.081,
+        "price_per_hour_usd": 3.494,
         "category": "next-gen",
         "source": "live",
         "extra": {
           "sample_size": 4
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
@@ -59936,7 +59936,7 @@
         "extra": {
           "sample_size": 4
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Secure)",
@@ -59944,7 +59944,7 @@
         "price_per_hour_usd": 5.29,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Community)",
@@ -59952,7 +59952,7 @@
         "price_per_hour_usd": 3.59,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (min)",
@@ -59961,9 +59961,9 @@
         "category": "next-gen",
         "source": "live",
         "extra": {
-          "sample_size": 5
+          "sample_size": 3
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
@@ -59972,9 +59972,9 @@
         "category": "next-gen",
         "source": "live",
         "extra": {
-          "sample_size": 5
+          "sample_size": 3
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Secure)",
@@ -59982,7 +59982,7 @@
         "price_per_hour_usd": 8.99,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Community)",
@@ -59990,18 +59990,18 @@
         "price_per_hour_usd": 5.98,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (min)",
         "gpu_model": "B300 SXM 288GB",
-        "price_per_hour_usd": 9.378,
+        "price_per_hour_usd": 9.385,
         "category": "next-gen",
         "source": "live",
         "extra": {
-          "sample_size": 3
+          "sample_size": 2
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
@@ -60010,9 +60010,9 @@
         "category": "next-gen",
         "source": "live",
         "extra": {
-          "sample_size": 3
+          "sample_size": 2
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Secure)",
@@ -60020,7 +60020,7 @@
         "price_per_hour_usd": 9.29,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "RunPod (Community)",
@@ -60028,7 +60028,7 @@
         "price_per_hour_usd": 6.94,
         "category": "next-gen",
         "source": "live",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (min)",
@@ -60039,7 +60039,7 @@
         "extra": {
           "sample_size": 2
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Vast.ai (median)",
@@ -60050,7 +60050,7 @@
         "extra": {
           "sample_size": 2
         },
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "AWS",
@@ -60059,7 +60059,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Azure",
@@ -60068,7 +60068,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "GCP",
@@ -60077,7 +60077,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Lambda Labs",
@@ -60086,7 +60086,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "CoreWeave",
@@ -60095,7 +60095,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Modal",
@@ -60104,7 +60104,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Baseten",
@@ -60113,7 +60113,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Hyperstack",
@@ -60122,7 +60122,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "TensorDock",
@@ -60131,7 +60131,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "HPC-AI",
@@ -60140,7 +60140,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Thunder Compute",
@@ -60149,7 +60149,7 @@
         "category": "current",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "AWS",
@@ -60158,7 +60158,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Azure",
@@ -60167,7 +60167,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "GCP",
@@ -60176,7 +60176,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Lambda Labs",
@@ -60185,7 +60185,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "CoreWeave",
@@ -60194,7 +60194,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Modal",
@@ -60203,7 +60203,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Baseten",
@@ -60212,7 +60212,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Hyperstack",
@@ -60221,7 +60221,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Thunder Compute",
@@ -60230,7 +60230,7 @@
         "category": "previous",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Lambda Labs",
@@ -60239,7 +60239,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "HPC-AI",
@@ -60248,7 +60248,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Yotta Labs",
@@ -60257,7 +60257,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Lambda Labs",
@@ -60266,7 +60266,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Modal",
@@ -60275,7 +60275,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Baseten",
@@ -60284,7 +60284,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "HPC-AI",
@@ -60293,7 +60293,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Yotta Labs",
@@ -60302,7 +60302,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-06-23",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Nebius",
@@ -60311,7 +60311,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-09-16",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       },
       {
         "provider": "Verda",
@@ -60320,7 +60320,7 @@
         "category": "next-gen",
         "source": "reference",
         "as_of": "2026-09-16",
-        "scrape_time": "2026-12-17T07:58:46Z"
+        "scrape_time": "2026-12-17T14:45:35Z"
       }
     ]
   }
